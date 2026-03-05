@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/g7vj6YXc)
 # AI.SPIRE Pre-Work — Phase 3: Engineering Practices
 
 **GitHub Classroom Phase 3 repo.** Days 6–9.
@@ -27,3 +28,19 @@ source .venv/bin/activate   # Mac/Linux
 # or: source .venv/Scripts/activate  (Windows Git Bash)
 pip install -r requirements-prework.txt
 ```
+
+
+## How to run
+
+1) Create and activate a virtual environment (Windows PowerShell):
+   - `python -m venv venv`
+   - `.\venv\Scripts\Activate.ps1`
+
+
+
+3) Run the project from the repository root:
+   - `python main.py`
+   - (If your entry point is different, replace `main.py` with the correct file.)
+
+4) Confirm success:
+   - You should see the program start without errors (and any expected output described above).
