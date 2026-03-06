@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/g7vj6YXc)
 # AI.SPIRE Pre-Work — Phase 3: Engineering Practices
 
 **GitHub Classroom Phase 3 repo.** Days 6–9.
@@ -27,3 +28,48 @@ source .venv/bin/activate   # Mac/Linux
 # or: source .venv/Scripts/activate  (Windows Git Bash)
 pip install -r requirements-prework.txt
 ```
+
+
+# How to run
+
+Follow the steps below to set up the environment and run the project locally.
+
+### Set up the environment
+
+From the project root directory:
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment:
+
+**Mac/Linux**
+
+```source .venv/bin/activate```
+
+**Windows**
+
+```source .venv/Scripts/activate```
+
+Install dependencies (if requirements.txt exists):
+
+pip install -r requirements.txt
+
+### Run the code
+
+Make sure you are in the project root directory, then run:
+
+python main.py
+
+(Replace main.py with the correct entry file if different.)
+
+### Confirm success
+
+The program runs successfully if:
+
+*   No errors appear in the terminal
+    
+*   The expected output is printed to the console
+    
+*   The process exits normally without exceptions
